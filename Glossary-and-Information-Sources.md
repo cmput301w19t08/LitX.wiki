@@ -1,4 +1,4 @@
-# Welcome to the LitX wiki
+# Glossary and Information Sources
 
 ## Common Terminology on LitX
 
@@ -10,12 +10,12 @@ Borrower : User who requests the temporary loan from another user's collection
 
 ISBN : The International Standard Book Number for identifying books by a common code
 
-Username : Unique moniker allowing owners and borrowers to keep track of their personal activities
-
 Book description : Collection of minimum required information about a book
  - Title
  - Author
  - ISBN
+
+Username : Unique moniker allowing owners and borrowers to keep track of their personal activities
 
 Contact information : Contains the required fields of email address and phone number
 
@@ -25,9 +25,9 @@ Accepted : The owner of a book gives permission to the borrower to pick up the b
 
 Decline a request : The owner has the right to reject a borrower if they do not want to lend their book to that user or if they accept the request of another reader.
 
-## Competitor
+## Main Competitor
 
-A competitor's product, Amazon Kindle Lending Library
+Amazon Kindle Lending Library
 
 https://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000739811
 
