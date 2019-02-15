@@ -1,0 +1,1 @@
+[[https://github.com/cmput301w19t08/LitX/blob/master/doc/State%20Diagrams/EditBook.png]]
