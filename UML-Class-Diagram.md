@@ -1,1 +1,1 @@
-![](https://github.com/cmput301w19t08/LitX/blob/master/doc/LitXUMLClassDiagramHalfOfTheWay.png)
+![](LitXUMLClassDiagramHalfOfTheWay.png)
