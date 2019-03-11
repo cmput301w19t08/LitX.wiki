@@ -30,10 +30,6 @@ US 03.01.01
 `2:1` As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that I can see all books matching my search that are available to be borrowed.
 
 Release Date: March 11\
-US 03.02.01
-`1:0` As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can contact the owner if the book seems interesting and is not with or promised to a different borrower.
-
-Release Date: March 11\
 US 04.01.01
 `3:0` As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can borrow the book from the owner to read.
 
@@ -65,6 +61,10 @@ US 01.05.01
 Release Date: March 18\
 US 02.02.01
 `3:0` As an owner or borrower, I want to edit the contact information in my profile, so that if my contact information changes other owners or borrowers can still contact me.
+
+Release Date: March 18\
+US 03.02.01
+`1:0` As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I can contact the owner if the book seems interesting and is not with or promised to a different borrower.
 
 Release Date: March 25\
 US 02.03.01
