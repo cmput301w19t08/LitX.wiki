@@ -1,10 +1,10 @@
 Part 4 will be completed on March 11. Part 5 will be completed by April 1. 
 ## Part 4
-Release Date: March 11
+Release Date: March 11\
 US 01.01.01
 `4:5` As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that if I get a new book it can be borrowed and borrowers know what book it is.
 
-Release Date: March 11
+Release Date: March 11/
 US 01.03.01
 `3:0` As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, so that I can clearly see if I have the book currently or if someone wants it.
 
