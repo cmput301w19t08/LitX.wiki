@@ -24,9 +24,6 @@ Release Date: March 11\
 US 02.01.01
 `4:7` As an owner or borrower, I want a profile with a unique username and my contact information, so that borrowers and owners can find my profile and contact me.
 
-Release Date: March 11\
-US 02.02.01
-`3:0` As an owner or borrower, I want to edit the contact information in my profile, so that if my contact information changes other owners or borrowers can still contact me.
 
 Release Date: March 11\
 US 03.01.01
@@ -64,6 +61,10 @@ US 01.02.01
 Release Date: March 18\
 US 01.05.01
 `2:0` As an owner, I want to view a list of all my books, filtered by status, so that I can easily view which books are available for borrowers, which are being borrowed, which have been accepted and which have been requested.
+
+Release Date: March 18\
+US 02.02.01
+`3:0` As an owner or borrower, I want to edit the contact information in my profile, so that if my contact information changes other owners or borrowers can still contact me.
 
 Release Date: March 25\
 US 02.03.01
