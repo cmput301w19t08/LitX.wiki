@@ -17,3 +17,5 @@ https://www.youtube.com/watch?v=xoTKpstv9f0 (video on text recognition with Came
 https://codelabs.developers.google.com/codelabs/barcodes/#4 (guide on Barcode Reading)
 
 https://guides.codepath.com/android/Book-Search-Tutorial (guide on searching for books using ISBN)
+
+https://developer.android.com/training/notify-user/build-notification#java
