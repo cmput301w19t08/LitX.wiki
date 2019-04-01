@@ -19,3 +19,7 @@ https://codelabs.developers.google.com/codelabs/barcodes/#4 (guide on Barcode Re
 https://guides.codepath.com/android/Book-Search-Tutorial (guide on searching for books using ISBN)
 
 https://developer.android.com/training/notify-user/build-notification#java
+
+https://androidhotel.wordpress.com/2011/12/14/a-simple-notification-system-with-the-intentservice-part-i/
+
+https://developer.android.com/training/notify-user/build-notification#java
