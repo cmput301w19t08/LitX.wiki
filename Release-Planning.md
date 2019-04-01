@@ -38,10 +38,6 @@ US 04.03.01
 `2` As an owner, I want to be notified of a request, so that I can decide if I want to loan the book out to the borrower.
 
 Release Date: March 11\
-US 06.02.01
-`2` As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I don't need to manually confirm I have borrowed the book.
-
-Release Date: March 11\
 US 06.03.01
 `3` As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I know which book to return to which owner.
 
@@ -119,19 +115,23 @@ US 09.02.01
 `3:1` As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I know where to meet the book owner.
 
 Release Date: March 29\
-`wow` As an owner or a borrower, I want to decide from a selection of time periods such that the analytics cover that period to filter out older series or to find out what books were most read over that period.
-
-Release Date: March 29\
-`wow` As an owner, I want to see a ranking of my books based on popularity so that I can see which of my book gets loaned most often.
-
-Release Date: March 29\
 `wow` As a borrower, I want to see the top 10 most popular books as soon as I enter the app.
 
-Release Date: March 29\
+Release Date: Future\
+`wow` As an owner or a borrower, I want to decide from a selection of time periods such that the analytics cover that period to filter out older series or to find out what books were most read over that period.
+
+Release Date: Future\
+`wow` As an owner, I want to see a ranking of my books based on popularity so that I can see which of my book gets loaned most often.
+
+Release Date: Future\
 `wow` As a borrower, I want to filter the books by owners who I have borrowed from before so that I can easily find owners that I can trust.
 
-Release Date: March 29\
+Release Date: Future\
 `wow` As a borrower, I want to order books by the number of times each book has been looked at recently so that I can know which book is more interesting.
 
-Release Date: March 29\
+Release Date: Future\
 `wow` As a borrower, I want to filter books that fellow readers are reading to give me suggestions about what books I might want to read next.
+
+Release Date: Future\
+US 06.02.01
+`2` As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I don't need to manually confirm I have borrowed the book.
