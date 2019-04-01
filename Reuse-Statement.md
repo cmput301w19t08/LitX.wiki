@@ -61,3 +61,32 @@ https://www.google.com/search?sa=G&hl=en-CA&q=read+book+relax&tbm=isch&tbs=simg:
 
 https://www.google.com/search?tbs=sbi:AMhZZisLS0lNjzPp4zAxhdoMvxREBpluCccpF0NMadg-WCBQdC454HOFBmWQqZ7Gymy6fN2qjRsr-hO6t8PlwXelsk9Gwi7Ibb05kdGNkAj3RKBJUHvIyV6wlDZ2UCFmjIQRfSlxOV2xKxiIjAqJbWvn-2gUbs7UCoJhUG5sw0w5jY0yYKXEER1RPJWw9I8PQEBtEstAyLN2ZsCkcJ5mYJhDfp3DpgVmYGBrWxwqz4bcRjB5E_1fQDQlhYM8vVD_1BsZwmNkr_15qt38vYOG43wuikPhjxykdocVz1pvwLjwjD_1ALZSuo1YSN-tPE3vCWhR2Kfq8rzP5xr8&btnG=Search%20by%20image&hl=en-CA
 
+https://www.youtube.com/watch?v=OPnusBmMQTw
+
+https://android-arsenal.com/details/1/806
+
+https://www.youtube.com/watch?v=mPOhnTnLcSY&t=557s
+
+https://github.com/firebase/FirebaseUI-Android/tree/master/storage#using-firebaseui-to-download-and-display-images
+
+https://firebase.google.com/docs/storage/web/delete-files
+
+https://firebase.google.com/docs/storage/android/upload-files
+
+https://www.techotopia.com/index.php/A_Firebase_Cloud_Storage_Tutorial
+
+https://medium.com/@ssaurel/create-a-splash-screen-on-android-the-right-way-93d6fb444857
+
+https://stackoverflow.com/questions/3646415/how-to-create-edittext-with-rounded-corners
+
+https://stackoverflow.com/questions/30413310/android-horizontal-line-with-text-in-middle
+
+https://stackoverflow.com/questions/12166559/how-to-add-a-gradient-to-buttons-in-android-through-xml
+
+https://medium.com/@inibukanadit/androidstarter-1-i-want-a-round-button-636bc5553d6d
+
+https://firebase.googleblog.com/2016/07/5-tips-for-firebase-storage.html
+
+https://bumptech.github.io/glide/doc/placeholders.html
+
+https://android-arsenal.com/details/1/806
